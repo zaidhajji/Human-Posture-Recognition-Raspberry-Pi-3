@@ -2,9 +2,15 @@
 
 Multi-person posture recognition (**standing, sitting, lying, bending**) at the edge, using YOLO11n-pose (NCNN) and a Random Forest classifier, with live feedback on an LCD and an LED.
 
-![Demo](docs/videos/demo.gif)
+## 🎥 Project Demonstration
 
-▶️ [Watch the full demo video](docs/videos/demo.mp4)
+### Quick Preview (20 seconds)
+
+![Project Demo](docs/videos/demo.gif)
+
+### Full Demonstration Video
+
+▶️ [Watch the Full Demo Video](docs/videos/demo.mp4)
 
 ## Features
 
