@@ -4,7 +4,7 @@ Multi-person posture recognition (**standing, sitting, lying, bending**) at the 
 
 ## 🎥 Project Demonstration
 
-### Quick Preview (20 seconds)
+### Quick Preview (30 seconds)
 
 ![Project Demo](docs/videos/demo.gif)
 
