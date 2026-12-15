@@ -24,13 +24,10 @@ It combines computer vision, machine learning, and embedded hardware to provide 
 
 ## 🎥 Project Demonstration
 
-### Quick Preview (30 seconds)
+### Quick Preview 
 
 ![Project Demo](docs/videos/demo.gif)
 
-### Full Demonstration Video
-
-▶️ [Watch the Full Project Demonstration](docs/videos/demo.mp4)
 
 ---
 
