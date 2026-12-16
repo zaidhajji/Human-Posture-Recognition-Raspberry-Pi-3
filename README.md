@@ -1,4 +1,4 @@
-# Real-Time Multi-Person Posture Recognition on Raspberry Pi 
+# Real-Time Multi-Person Posture Recognition on Raspberry Pi 3
 
 ### YOLO11n-Pose (NCNN) + Random Forest — Edge AI for standing / sitting / bending / lying
 
