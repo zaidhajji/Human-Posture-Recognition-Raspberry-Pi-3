@@ -1,4 +1,4 @@
-# Real-Time Multi-Person Posture Recognition on Raspberry Pi 3B+
+# Real-Time Multi-Person Posture Recognition on Raspberry Pi 
 
 ### YOLO11n-Pose (NCNN) + Random Forest — Edge AI for standing / sitting / bending / lying
 
@@ -8,7 +8,7 @@
 
 > Mini-project technical report — Topic 2: *Human Posture Recognition on Raspberry Pi*
 > Higher Institute of Computer Science · Third year – Embedded Systems · Academic year 2026–2027
-> **Authors:** Rania Ladhari, Med Firas Louhichi, Zaid Hajji, Oussema Tebai
+> **Authors:** Zaid Hajji, Rania Ladhari, Med Firas Louhichi, Oussema Tebai
 > **Supervisor:** Ms. Sarra Ben Hlima
 
 ![Project Demo](docs/videos/demo.gif)
